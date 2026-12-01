@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T09:00:38.364335+00:00",
+  "generatedAt": "2026-12-01T16:41:15.669497+00:00",
   "sets": [
     {
       "label": "12V",
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 689,
+      "count": 690,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -1147,12 +1147,12 @@
       "theme": "Forma"
     },
     {
-      "label": "Formula 1",
-      "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/formula-1.json",
+      "label": "Formula 1 Series 1",
+      "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/formula-1-series-1.json",
       "count": 16,
       "part": 1,
       "parts": 1,
-      "theme": "Formula 1"
+      "theme": "Formula 1 Series 1"
     },
     {
       "label": "Fortnite",
@@ -3037,7 +3037,7 @@
     {
       "label": "Tabletop Games and Puzzles",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/tabletop-games-and-puzzles.json",
-      "count": 142,
+      "count": 143,
       "part": 1,
       "parts": 1,
       "theme": "Tabletop Games and Puzzles"
@@ -4067,6 +4067,14 @@
       "part": 1,
       "parts": 1,
       "category": "Dark Forest"
+    },
+    {
+      "label": "Database Sets",
+      "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/database-sets.json",
+      "count": 31,
+      "part": 1,
+      "parts": 1,
+      "category": "Database Sets"
     },
     {
       "label": "DC Comics Super Heroes",
@@ -6079,7 +6087,7 @@
     {
       "label": "Unknown",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/unknown.json",
-      "count": 449,
+      "count": 447,
       "part": 1,
       "parts": 1,
       "category": "Unknown"
@@ -6246,8 +6254,8 @@
     "Books",
     "Botanicals",
     "Brick Sketches",
-    "Brickheadz",
     "BrickHeadz",
+    "Brickheadz",
     "BrickLink",
     "BrickLink Designer Program",
     "Bricks & More",
@@ -6340,7 +6348,7 @@
     "FIRST LEGO League",
     "Forestmen",
     "Forma",
-    "Formula 1",
+    "Formula 1 Series 1",
     "Fortnite",
     "Freestyle",
     "Friends",
@@ -6539,8 +6547,8 @@
     "Soccer",
     "Sofia the First",
     "Soft Bricks",
-    "Sonic the Hedgehog",
     "Sonic The Hedgehog",
+    "Sonic the Hedgehog",
     "Space",
     "Space Police I",
     "Space Police II",
@@ -6640,10 +6648,10 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31606,
-    "minifigureCount": 18934,
+    "setCount": 31608,
+    "minifigureCount": 18963,
     "setChunkCount": 446,
-    "minifigureChunkCount": 328,
+    "minifigureChunkCount": 329,
     "maxItemsPerChunk": 800
   }
 }
