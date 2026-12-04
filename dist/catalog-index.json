@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T22:03:19.140534+00:00",
+  "generatedAt": "2026-12-04T01:31:06.160314+00:00",
   "sets": [
     {
       "label": "12V",
@@ -221,7 +221,7 @@
     {
       "label": "Avengers",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/avengers.json",
-      "count": 107,
+      "count": 108,
       "part": 1,
       "parts": 1,
       "theme": "Avengers"
@@ -269,7 +269,7 @@
     {
       "label": "Basic Set",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/basic-set.json",
-      "count": 425,
+      "count": 426,
       "part": 1,
       "parts": 1,
       "theme": "Basic Set"
@@ -541,7 +541,7 @@
     {
       "label": "City",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/city.json",
-      "count": 305,
+      "count": 306,
       "part": 1,
       "parts": 1,
       "theme": "City"
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 691,
+      "count": 692,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -677,7 +677,7 @@
     {
       "label": "Creator",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/creator.json",
-      "count": 254,
+      "count": 252,
       "part": 1,
       "parts": 1,
       "theme": "Creator"
@@ -685,7 +685,7 @@
     {
       "label": "Creator 3-in-1",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/creator-3-in-1.json",
-      "count": 286,
+      "count": 288,
       "part": 1,
       "parts": 1,
       "theme": "Creator 3-in-1"
@@ -949,7 +949,7 @@
     {
       "label": "Duplo",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/duplo.json",
-      "count": 204,
+      "count": 196,
       "part": 1,
       "parts": 1,
       "theme": "Duplo"
@@ -3021,7 +3021,7 @@
     {
       "label": "Super Heroes Marvel",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/super-heroes-marvel.json",
-      "count": 63,
+      "count": 62,
       "part": 1,
       "parts": 1,
       "theme": "Super Heroes Marvel"
@@ -3285,7 +3285,7 @@
     {
       "label": "Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/town.json",
-      "count": 427,
+      "count": 434,
       "part": 1,
       "parts": 1,
       "theme": "Town"
@@ -5199,7 +5199,7 @@
     {
       "label": "Police",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/police.json",
-      "count": 333,
+      "count": 335,
       "part": 1,
       "parts": 1,
       "category": "Police"
@@ -6278,8 +6278,8 @@
     "Books",
     "Botanicals",
     "Brick Sketches",
-    "BrickHeadz",
     "Brickheadz",
+    "BrickHeadz",
     "BrickLink",
     "BrickLink Designer Program",
     "Bricks & More",
@@ -6675,8 +6675,8 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31760,
-    "minifigureCount": 18963,
+    "setCount": 31762,
+    "minifigureCount": 18965,
     "setChunkCount": 449,
     "minifigureChunkCount": 329,
     "maxItemsPerChunk": 800
