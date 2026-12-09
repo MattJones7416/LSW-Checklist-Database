@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T11:17:32.851098+00:00",
+  "generatedAt": "2026-12-09T12:01:03.886076+00:00",
   "sets": [
     {
       "label": "12V",
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 696,
+      "count": 697,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -1685,7 +1685,7 @@
     {
       "label": "LEGO Art",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/lego-art.json",
-      "count": 26,
+      "count": 27,
       "part": 1,
       "parts": 1,
       "theme": "LEGO Art"
@@ -2333,7 +2333,7 @@
     {
       "label": "Promotional",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/promotional.json",
-      "count": 520,
+      "count": 523,
       "part": 1,
       "parts": 1,
       "theme": "Promotional"
@@ -6278,8 +6278,8 @@
     "Books",
     "Botanicals",
     "Brick Sketches",
-    "Brickheadz",
     "BrickHeadz",
+    "Brickheadz",
     "BrickLink",
     "BrickLink Designer Program",
     "Bricks & More",
@@ -6574,8 +6574,8 @@
     "Soccer",
     "Sofia the First",
     "Soft Bricks",
-    "Sonic The Hedgehog",
     "Sonic the Hedgehog",
+    "Sonic The Hedgehog",
     "Space",
     "Space Police I",
     "Space Police II",
@@ -6675,7 +6675,7 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31786,
+    "setCount": 31791,
     "minifigureCount": 18965,
     "setChunkCount": 449,
     "minifigureChunkCount": 329,
