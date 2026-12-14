@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T13:54:18.083106+00:00",
+  "generatedAt": "2026-12-14T14:55:11.960804+00:00",
   "sets": [
     {
       "label": "12V",
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 701,
+      "count": 702,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -2077,7 +2077,7 @@
     {
       "label": "Ninjago",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/ninjago.json",
-      "count": 694,
+      "count": 695,
       "part": 1,
       "parts": 1,
       "theme": "Ninjago"
@@ -5063,7 +5063,7 @@
     {
       "label": "Ninjago (2/2)",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/ninjago-p2.json",
-      "count": 134,
+      "count": 135,
       "part": 2,
       "parts": 2,
       "category": "Ninjago"
@@ -6655,8 +6655,8 @@
     "Various",
     "Vehicle",
     "Video Games and Accessories",
-    "Vidiyo",
     "VIDIYO",
+    "Vidiyo",
     "Vikings",
     "Villains",
     "VIP Add-On Packs",
@@ -6675,8 +6675,8 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31810,
-    "minifigureCount": 18980,
+    "setCount": 31812,
+    "minifigureCount": 18981,
     "setChunkCount": 449,
     "minifigureChunkCount": 329,
     "maxItemsPerChunk": 800
