@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T14:55:11.960804+00:00",
+  "generatedAt": "2026-12-15T19:54:17.226830+00:00",
   "sets": [
     {
       "label": "12V",
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 702,
+      "count": 703,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -725,7 +725,7 @@
     {
       "label": "Database Sets",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/database-sets.json",
-      "count": 133,
+      "count": 134,
       "part": 1,
       "parts": 1,
       "theme": "Database Sets"
@@ -1277,7 +1277,7 @@
     {
       "label": "Gear (2/2)",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/gear-p2.json",
-      "count": 678,
+      "count": 679,
       "part": 2,
       "parts": 2,
       "theme": "Gear"
@@ -1613,7 +1613,7 @@
     {
       "label": "Key Chain (2/2)",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/key-chain-p2.json",
-      "count": 76,
+      "count": 77,
       "part": 2,
       "parts": 2,
       "theme": "Key Chain"
@@ -2669,7 +2669,7 @@
     {
       "label": "Series 30 Minifigures",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/series-30-minifigures.json",
-      "count": 2,
+      "count": 14,
       "part": 1,
       "parts": 1,
       "theme": "Series 30 Minifigures"
@@ -3623,7 +3623,7 @@
     {
       "label": "Activity Books with LEGO Parts",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/activity-books-with-lego-parts.json",
-      "count": 200,
+      "count": 199,
       "part": 1,
       "parts": 1,
       "category": "Activity Books with LEGO Parts"
@@ -5871,7 +5871,7 @@
     {
       "label": "The Infinity Saga",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/the-infinity-saga.json",
-      "count": 104,
+      "count": 105,
       "part": 1,
       "parts": 1,
       "category": "The Infinity Saga"
@@ -6655,8 +6655,8 @@
     "Various",
     "Vehicle",
     "Video Games and Accessories",
-    "VIDIYO",
     "Vidiyo",
+    "VIDIYO",
     "Vikings",
     "Villains",
     "VIP Add-On Packs",
@@ -6675,7 +6675,7 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31812,
+    "setCount": 31828,
     "minifigureCount": 18981,
     "setChunkCount": 449,
     "minifigureChunkCount": 329,
