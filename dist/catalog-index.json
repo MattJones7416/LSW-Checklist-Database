@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T05:46:38.094518+00:00",
+  "generatedAt": "2026-12-20T05:41:15.631764+00:00",
   "sets": [
     {
       "label": "12V",
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 707,
+      "count": 708,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -1429,7 +1429,7 @@
     {
       "label": "Houseware",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/houseware.json",
-      "count": 658,
+      "count": 659,
       "part": 1,
       "parts": 1,
       "theme": "Houseware"
@@ -1581,7 +1581,7 @@
     {
       "label": "Jurassic World",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/jurassic-world.json",
-      "count": 141,
+      "count": 142,
       "part": 1,
       "parts": 1,
       "theme": "Jurassic World"
@@ -1925,7 +1925,7 @@
     {
       "label": "Minecraft",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/minecraft.json",
-      "count": 229,
+      "count": 230,
       "part": 1,
       "parts": 1,
       "theme": "Minecraft"
@@ -2125,7 +2125,7 @@
     {
       "label": "Other",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/other.json",
-      "count": 189,
+      "count": 188,
       "part": 1,
       "parts": 1,
       "theme": "Other"
@@ -4975,7 +4975,7 @@
     {
       "label": "Minecraft",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/minecraft.json",
-      "count": 279,
+      "count": 280,
       "part": 1,
       "parts": 1,
       "category": "Minecraft"
@@ -6278,8 +6278,8 @@
     "Books",
     "Botanicals",
     "Brick Sketches",
-    "Brickheadz",
     "BrickHeadz",
+    "Brickheadz",
     "BrickLink",
     "BrickLink Designer Program",
     "Bricks & More",
@@ -6574,8 +6574,8 @@
     "Soccer",
     "Sofia the First",
     "Soft Bricks",
-    "Sonic the Hedgehog",
     "Sonic The Hedgehog",
+    "Sonic the Hedgehog",
     "Space",
     "Space Police I",
     "Space Police II",
@@ -6655,8 +6655,8 @@
     "Various",
     "Vehicle",
     "Video Games and Accessories",
-    "VIDIYO",
     "Vidiyo",
+    "VIDIYO",
     "Vikings",
     "Villains",
     "VIP Add-On Packs",
@@ -6675,8 +6675,8 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31876,
-    "minifigureCount": 18981,
+    "setCount": 31879,
+    "minifigureCount": 18982,
     "setChunkCount": 449,
     "minifigureChunkCount": 329,
     "maxItemsPerChunk": 800
