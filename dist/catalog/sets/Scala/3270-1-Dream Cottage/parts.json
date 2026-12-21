@@ -576,15 +576,6 @@
     "bricklink_part_num": "6923"
   },
   {
-    "part_num": "6925",
-    "name": "Scala, Chair, Highback Dining",
-    "color_name": "Salmon",
-    "quantity": 1,
-    "is_spare": false,
-    "image_url": "https://cdn.rebrickable.com/media/parts/photos/12/6925-12-b3cf1f69-f6c4-4a76-b5bb-e8270ebd77bb.jpg",
-    "bricklink_part_num": "6925"
-  },
-  {
     "part_num": "6932a",
     "name": "Belville / Scala, Equipment, Bottle Perfume with Pyramid Base and Atomizer",
     "color_name": "Yellow",
@@ -871,5 +862,14 @@
     "is_spare": false,
     "image_url": "https://cdn.rebrickable.com/media/parts/photos/100/72881-100-02521856-2fef-4e49-8af4-6a4832d4a215.jpg",
     "bricklink_part_num": "72881"
+  },
+  {
+    "part_num": "sc6925",
+    "name": "Scala, Chair, Highback Dining",
+    "color_name": "Salmon",
+    "quantity": 1,
+    "is_spare": false,
+    "image_url": "https://cdn.rebrickable.com/media/parts/photos/12/sc6925-12-b3cf1f69-f6c4-4a76-b5bb-e8270ebd77bb.jpg",
+    "bricklink_part_num": "sc6925"
   }
 ]
