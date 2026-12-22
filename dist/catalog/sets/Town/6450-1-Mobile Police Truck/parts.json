@@ -54,6 +54,24 @@
     "bricklink_part_num": "3710"
   },
   {
+    "part_num": "4770",
+    "name": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
+    "color_name": "Trans-Red",
+    "quantity": 3,
+    "is_spare": true,
+    "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/36/4770.png",
+    "bricklink_part_num": "4770"
+  },
+  {
+    "part_num": "4770",
+    "name": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
+    "color_name": "Trans-Yellow",
+    "quantity": 3,
+    "is_spare": true,
+    "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/46/4770.png",
+    "bricklink_part_num": "4770"
+  },
+  {
     "part_num": "3005",
     "name": "Brick 1 x 1",
     "color_name": "White",
@@ -159,24 +177,6 @@
     "quantity": 2,
     "is_spare": false,
     "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/33/4770.png",
-    "bricklink_part_num": "4770"
-  },
-  {
-    "part_num": "4770",
-    "name": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
-    "color_name": "Trans-Red",
-    "quantity": 2,
-    "is_spare": false,
-    "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/36/4770.png",
-    "bricklink_part_num": "4770"
-  },
-  {
-    "part_num": "4770",
-    "name": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
-    "color_name": "Trans-Yellow",
-    "quantity": 2,
-    "is_spare": false,
-    "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/46/4770.png",
     "bricklink_part_num": "4770"
   },
   {
@@ -413,7 +413,7 @@
     "name": "Plate 2 x 4 with Electric Contacts",
     "color_name": "White",
     "quantity": 1,
-    "is_spare": false,
+    "is_spare": true,
     "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/15/4757.png",
     "bricklink_part_num": "4757"
   },
@@ -422,7 +422,7 @@
     "name": "Plate 2 x 8 with Electric Contacts",
     "color_name": "White",
     "quantity": 1,
-    "is_spare": false,
+    "is_spare": true,
     "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/15/4758.png",
     "bricklink_part_num": "4758"
   },
@@ -442,24 +442,6 @@
     "quantity": 1,
     "is_spare": true,
     "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/33/4770.png",
-    "bricklink_part_num": "4770"
-  },
-  {
-    "part_num": "4770",
-    "name": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
-    "color_name": "Trans-Red",
-    "quantity": 1,
-    "is_spare": true,
-    "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/36/4770.png",
-    "bricklink_part_num": "4770"
-  },
-  {
-    "part_num": "4770",
-    "name": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
-    "color_name": "Trans-Yellow",
-    "quantity": 1,
-    "is_spare": true,
-    "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/46/4770.png",
     "bricklink_part_num": "4770"
   },
   {

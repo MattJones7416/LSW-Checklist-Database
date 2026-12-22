@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T06:18:30.388555+00:00",
+  "generatedAt": "2026-12-22T07:05:05.870648+00:00",
   "sets": [
     {
       "label": "12V",
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 709,
+      "count": 710,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -1429,7 +1429,7 @@
     {
       "label": "Houseware",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/houseware.json",
-      "count": 659,
+      "count": 687,
       "part": 1,
       "parts": 1,
       "theme": "Houseware"
@@ -5493,6 +5493,14 @@
       "category": "Series 3 Minifigures"
     },
     {
+      "label": "Series 30 Minifigures",
+      "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/series-30-minifigures.json",
+      "count": 13,
+      "part": 1,
+      "parts": 1,
+      "category": "Series 30 Minifigures"
+    },
+    {
       "label": "Series 4 Minifigures",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/series-4-minifigures.json",
       "count": 15,
@@ -6278,8 +6286,8 @@
     "Books",
     "Botanicals",
     "Brick Sketches",
-    "Brickheadz",
     "BrickHeadz",
+    "Brickheadz",
     "BrickLink",
     "BrickLink Designer Program",
     "Bricks & More",
@@ -6574,8 +6582,8 @@
     "Soccer",
     "Sofia the First",
     "Soft Bricks",
-    "Sonic The Hedgehog",
     "Sonic the Hedgehog",
+    "Sonic The Hedgehog",
     "Space",
     "Space Police I",
     "Space Police II",
@@ -6675,10 +6683,10 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31882,
-    "minifigureCount": 18982,
+    "setCount": 31911,
+    "minifigureCount": 18995,
     "setChunkCount": 449,
-    "minifigureChunkCount": 329,
+    "minifigureChunkCount": 330,
     "maxItemsPerChunk": 800
   }
 }
