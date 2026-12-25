@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T06:44:45.016436+00:00",
+  "generatedAt": "2026-12-25T07:00:13.284160+00:00",
   "sets": [
     {
       "label": "12V",
@@ -373,7 +373,7 @@
     {
       "label": "Books",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/books.json",
-      "count": 730,
+      "count": 731,
       "part": 1,
       "parts": 1,
       "theme": "Books"
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 712,
+      "count": 713,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -2981,7 +2981,7 @@
     {
       "label": "Story Books",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/story-books.json",
-      "count": 424,
+      "count": 426,
       "part": 1,
       "parts": 1,
       "theme": "Story Books"
@@ -3093,7 +3093,7 @@
     {
       "label": "Technic (2/2)",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/technic-p2.json",
-      "count": 170,
+      "count": 178,
       "part": 2,
       "parts": 2,
       "theme": "Technic"
@@ -6286,8 +6286,8 @@
     "Books",
     "Botanicals",
     "Brick Sketches",
-    "Brickheadz",
     "BrickHeadz",
+    "Brickheadz",
     "BrickLink",
     "BrickLink Designer Program",
     "Bricks & More",
@@ -6582,8 +6582,8 @@
     "Soccer",
     "Sofia the First",
     "Soft Bricks",
-    "Sonic the Hedgehog",
     "Sonic The Hedgehog",
+    "Sonic the Hedgehog",
     "Space",
     "Space Police I",
     "Space Police II",
@@ -6683,7 +6683,7 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31937,
+    "setCount": 31949,
     "minifigureCount": 18995,
     "setChunkCount": 449,
     "minifigureChunkCount": 330,
