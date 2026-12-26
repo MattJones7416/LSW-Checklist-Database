@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T07:00:13.284160+00:00",
+  "generatedAt": "2026-12-26T06:39:15.604549+00:00",
   "sets": [
     {
       "label": "12V",
@@ -53,7 +53,7 @@
     {
       "label": "Activity Books with LEGO Parts",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/activity-books-with-lego-parts.json",
-      "count": 498,
+      "count": 499,
       "part": 1,
       "parts": 1,
       "theme": "Activity Books with LEGO Parts"
@@ -309,7 +309,7 @@
     {
       "label": "Bionicle",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/bionicle.json",
-      "count": 479,
+      "count": 473,
       "part": 1,
       "parts": 1,
       "theme": "Bionicle"
@@ -373,7 +373,7 @@
     {
       "label": "Books",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/books.json",
-      "count": 731,
+      "count": 730,
       "part": 1,
       "parts": 1,
       "theme": "Books"
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 713,
+      "count": 714,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -1277,7 +1277,7 @@
     {
       "label": "Gear (2/2)",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/gear-p2.json",
-      "count": 684,
+      "count": 690,
       "part": 2,
       "parts": 2,
       "theme": "Gear"
@@ -1429,7 +1429,7 @@
     {
       "label": "Houseware",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/houseware.json",
-      "count": 687,
+      "count": 688,
       "part": 1,
       "parts": 1,
       "theme": "Houseware"
@@ -1693,7 +1693,7 @@
     {
       "label": "LEGO Brand Store",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/lego-brand-store.json",
-      "count": 377,
+      "count": 381,
       "part": 1,
       "parts": 1,
       "theme": "LEGO Brand Store"
@@ -3623,7 +3623,7 @@
     {
       "label": "Activity Books with LEGO Parts",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/activity-books-with-lego-parts.json",
-      "count": 199,
+      "count": 201,
       "part": 1,
       "parts": 1,
       "category": "Activity Books with LEGO Parts"
@@ -3943,7 +3943,7 @@
     {
       "label": "Chinese Traditional Festivals",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/chinese-traditional-festivals.json",
-      "count": 140,
+      "count": 147,
       "part": 1,
       "parts": 1,
       "category": "Chinese Traditional Festivals"
@@ -4095,7 +4095,7 @@
     {
       "label": "Database Sets",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/database-sets.json",
-      "count": 45,
+      "count": 52,
       "part": 1,
       "parts": 1,
       "category": "Database Sets"
@@ -4807,7 +4807,7 @@
     {
       "label": "LEGO Brand Store",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/lego-brand-store.json",
-      "count": 214,
+      "count": 216,
       "part": 1,
       "parts": 1,
       "category": "LEGO Brand Store"
@@ -6286,8 +6286,8 @@
     "Books",
     "Botanicals",
     "Brick Sketches",
-    "BrickHeadz",
     "Brickheadz",
+    "BrickHeadz",
     "BrickLink",
     "BrickLink Designer Program",
     "Bricks & More",
@@ -6683,8 +6683,8 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31949,
-    "minifigureCount": 18995,
+    "setCount": 31955,
+    "minifigureCount": 19013,
     "setChunkCount": 449,
     "minifigureChunkCount": 330,
     "maxItemsPerChunk": 800
