@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T06:39:15.604549+00:00",
+  "generatedAt": "2026-12-27T06:33:40.315763+00:00",
   "sets": [
     {
       "label": "12V",
@@ -253,7 +253,7 @@
     {
       "label": "Bags, Totes, & Luggage (2/2)",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/bags-totes-luggage-p2.json",
-      "count": 230,
+      "count": 231,
       "part": 2,
       "parts": 2,
       "theme": "Bags, Totes, & Luggage"
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 714,
+      "count": 715,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -1013,7 +1013,7 @@
     {
       "label": "Elves",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/elves.json",
-      "count": 42,
+      "count": 43,
       "part": 1,
       "parts": 1,
       "theme": "Elves"
@@ -4431,7 +4431,7 @@
     {
       "label": "Friends (2/2)",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/friends-p2.json",
-      "count": 117,
+      "count": 133,
       "part": 2,
       "parts": 2,
       "category": "Friends"
@@ -6683,8 +6683,8 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31955,
-    "minifigureCount": 19013,
+    "setCount": 31958,
+    "minifigureCount": 19029,
     "setChunkCount": 449,
     "minifigureChunkCount": 330,
     "maxItemsPerChunk": 800
