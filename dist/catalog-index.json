@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T07:44:23.924032+00:00",
+  "generatedAt": "2026-12-30T07:16:42.747068+00:00",
   "sets": [
     {
       "label": "12V",
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 717,
+      "count": 718,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -2837,7 +2837,7 @@
     {
       "label": "Speed Champions",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/speed-champions.json",
-      "count": 118,
+      "count": 119,
       "part": 1,
       "parts": 1,
       "theme": "Speed Champions"
@@ -2941,7 +2941,7 @@
     {
       "label": "Star Wars (2/2)",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/star-wars-p2.json",
-      "count": 338,
+      "count": 339,
       "part": 2,
       "parts": 2,
       "theme": "Star Wars"
@@ -4535,7 +4535,7 @@
     {
       "label": "Halloween",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/halloween.json",
-      "count": 8,
+      "count": 9,
       "part": 1,
       "parts": 1,
       "category": "Halloween"
@@ -6286,8 +6286,8 @@
     "Books",
     "Botanicals",
     "Brick Sketches",
-    "Brickheadz",
     "BrickHeadz",
+    "Brickheadz",
     "BrickLink",
     "BrickLink Designer Program",
     "Bricks & More",
@@ -6663,8 +6663,8 @@
     "Various",
     "Vehicle",
     "Video Games and Accessories",
-    "VIDIYO",
     "Vidiyo",
+    "VIDIYO",
     "Vikings",
     "Villains",
     "VIP Add-On Packs",
@@ -6683,8 +6683,8 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31962,
-    "minifigureCount": 19038,
+    "setCount": 31965,
+    "minifigureCount": 19039,
     "setChunkCount": 449,
     "minifigureChunkCount": 330,
     "maxItemsPerChunk": 800
