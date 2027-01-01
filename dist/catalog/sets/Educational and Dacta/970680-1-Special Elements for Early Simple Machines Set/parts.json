@@ -126,24 +126,6 @@
     "bricklink_part_num": "6525"
   },
   {
-    "part_num": "6526",
-    "name": "Duplo Technic Crank Handle",
-    "color_name": "Yellow",
-    "quantity": 1,
-    "is_spare": false,
-    "image_url": "https://cdn.rebrickable.com/media/parts/elements/4493718.jpg",
-    "bricklink_part_num": "6526"
-  },
-  {
-    "part_num": "6527",
-    "name": "Duplo Technic Wedge Belt Wheel",
-    "color_name": "Yellow",
-    "quantity": 1,
-    "is_spare": false,
-    "image_url": "https://cdn.rebrickable.com/media/parts/elements/4271570.jpg",
-    "bricklink_part_num": "6527"
-  },
-  {
     "part_num": "6529",
     "name": "Duplo Technic Gear 4 x 4, 24 Tooth",
     "color_name": "Red",
@@ -169,5 +151,23 @@
     "is_spare": false,
     "image_url": "https://cdn.rebrickable.com/media/parts/elements/75536.jpg",
     "bricklink_part_num": "75536"
+  },
+  {
+    "part_num": "dup6526",
+    "name": "Duplo Technic Crank Handle",
+    "color_name": "Yellow",
+    "quantity": 1,
+    "is_spare": false,
+    "image_url": "https://cdn.rebrickable.com/media/parts/elements/4493718.jpg",
+    "bricklink_part_num": "dup6526"
+  },
+  {
+    "part_num": "dup6527",
+    "name": "Duplo Technic Wedge Belt Wheel",
+    "color_name": "Yellow",
+    "quantity": 1,
+    "is_spare": false,
+    "image_url": "https://cdn.rebrickable.com/media/parts/elements/4271570.jpg",
+    "bricklink_part_num": "dup6527"
   }
 ]

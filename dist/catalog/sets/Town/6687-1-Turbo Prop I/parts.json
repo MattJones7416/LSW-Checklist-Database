@@ -191,22 +191,22 @@
     "bricklink_part_num": "2437"
   },
   {
-    "part_num": "3002",
-    "name": "Brick 2 x 3",
+    "part_num": "3002a",
+    "name": "Brick 2 x 3 without Cross Supports",
     "color_name": "Red",
     "quantity": 1,
     "is_spare": false,
-    "image_url": "https://cdn.rebrickable.com/media/parts/elements/300221.jpg",
-    "bricklink_part_num": "3002"
+    "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/4/3002.png",
+    "bricklink_part_num": "3002a"
   },
   {
-    "part_num": "3003",
-    "name": "Brick 2 x 2",
+    "part_num": "3003a",
+    "name": "Brick 2 x 2 without Inside Ridges",
     "color_name": "Black",
     "quantity": 1,
     "is_spare": false,
-    "image_url": "https://cdn.rebrickable.com/media/parts/elements/300326.jpg",
-    "bricklink_part_num": "3003"
+    "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/0/3003.png",
+    "bricklink_part_num": "3003a"
   },
   {
     "part_num": "3021",
@@ -372,6 +372,24 @@
     "quantity": 1,
     "is_spare": false,
     "image_url": "https://cdn.rebrickable.com/media/parts/elements/3005748.jpg",
+    "bricklink_part_num": "6141"
+  },
+  {
+    "part_num": "6141",
+    "name": "Plate Round 1 x 1 with Solid Stud",
+    "color_name": "Trans-Green",
+    "quantity": 1,
+    "is_spare": true,
+    "image_url": "https://cdn.rebrickable.com/media/parts/elements/3005748.jpg",
+    "bricklink_part_num": "6141"
+  },
+  {
+    "part_num": "6141",
+    "name": "Plate Round 1 x 1 with Solid Stud",
+    "color_name": "Trans-Red",
+    "quantity": 1,
+    "is_spare": true,
+    "image_url": "https://cdn.rebrickable.com/media/parts/elements/3005741.jpg",
     "bricklink_part_num": "6141"
   },
   {

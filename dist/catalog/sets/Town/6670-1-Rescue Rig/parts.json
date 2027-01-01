@@ -279,13 +279,22 @@
     "bricklink_part_num": "298c02"
   },
   {
-    "part_num": "3010",
-    "name": "Brick 1 x 4",
+    "part_num": "298c02",
+    "name": "Lever Small Base with Black Lever",
+    "color_name": "White",
+    "quantity": 1,
+    "is_spare": true,
+    "image_url": "https://cdn.rebrickable.com/media/parts/elements/73737.jpg",
+    "bricklink_part_num": "298c02"
+  },
+  {
+    "part_num": "3010a",
+    "name": "Brick 1 x 4 with Bottom Tubes, Lowered Center Cross Support",
     "color_name": "Red",
     "quantity": 1,
     "is_spare": false,
-    "image_url": "https://cdn.rebrickable.com/media/parts/elements/301021.jpg",
-    "bricklink_part_num": "3010"
+    "image_url": "https://cdn.rebrickable.com/media/parts/photos/4/3010a-4-af8ee903-297a-4c55-a39d-f146817e508b.jpg",
+    "bricklink_part_num": "3010a"
   },
   {
     "part_num": "3022",
@@ -479,6 +488,15 @@
     "is_spare": false,
     "image_url": "https://cdn.rebrickable.com/media/parts/ldraw/15/6016.png",
     "bricklink_part_num": "6016"
+  },
+  {
+    "part_num": "6141",
+    "name": "Plate Round 1 x 1 with Solid Stud",
+    "color_name": "Trans-Yellow",
+    "quantity": 1,
+    "is_spare": true,
+    "image_url": "https://cdn.rebrickable.com/media/parts/elements/3005744.jpg",
+    "bricklink_part_num": "6141"
   },
   {
     "part_num": "970c28",
