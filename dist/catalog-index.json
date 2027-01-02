@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T07:39:21.060517+00:00",
+  "generatedAt": "2027-01-02T07:06:23.784636+00:00",
   "sets": [
     {
       "label": "12V",
@@ -589,7 +589,7 @@
     {
       "label": "Classic Town",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/sets/classic-town.json",
-      "count": 720,
+      "count": 721,
       "part": 1,
       "parts": 1,
       "theme": "Classic Town"
@@ -4095,7 +4095,7 @@
     {
       "label": "Database Sets",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/database-sets.json",
-      "count": 52,
+      "count": 53,
       "part": 1,
       "parts": 1,
       "category": "Database Sets"
@@ -5223,7 +5223,7 @@
     {
       "label": "Promotional",
       "url": "https://raw.githubusercontent.com/MattJones7416/LSW-Checklist-Database/refs/heads/main/dist/chunks/minifigures/promotional.json",
-      "count": 70,
+      "count": 71,
       "part": 1,
       "parts": 1,
       "category": "Promotional"
@@ -6582,8 +6582,8 @@
     "Soccer",
     "Sofia the First",
     "Soft Bricks",
-    "Sonic the Hedgehog",
     "Sonic The Hedgehog",
+    "Sonic the Hedgehog",
     "Space",
     "Space Police I",
     "Space Police II",
@@ -6663,8 +6663,8 @@
     "Various",
     "Vehicle",
     "Video Games and Accessories",
-    "Vidiyo",
     "VIDIYO",
+    "Vidiyo",
     "Vikings",
     "Villains",
     "VIP Add-On Packs",
@@ -6683,8 +6683,8 @@
     "Zooters"
   ],
   "summary": {
-    "setCount": 31977,
-    "minifigureCount": 19039,
+    "setCount": 31978,
+    "minifigureCount": 19041,
     "setChunkCount": 449,
     "minifigureChunkCount": 330,
     "maxItemsPerChunk": 800
